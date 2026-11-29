@@ -23,7 +23,7 @@ When Habit Hooks says "nothing scanned", the setup is broken, even though it sti
 
 1. Check `git status` that everything is checked in, otherwise stop.
 1. Run `habit-hooks --all`.
-1. Apply one fix, starting with the findings in `RoutingRules.java`.
+1. Apply one fix, starting with the findings in `RoutingRules.java`. One fix is one refactoring you can name in a few words, like extract method, move method or rename. Split a bigger change into such steps, each one green and committed.
 1. Run `./build_and_test.sh`. If it fails, fix or revert with `git revert`, never `git reset --hard`.
 1. Commit with the message from `bash tools/create-commit-message.sh proven refactor "<short-message>"` (gives `- r <short-message>`).
 1. Repeat until `habit-hooks --all` reports no findings, or only findings you decided to leave.
