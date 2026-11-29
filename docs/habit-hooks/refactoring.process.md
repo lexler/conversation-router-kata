@@ -4,7 +4,7 @@ Habit Hooks is a code-smell sensor tool, run as `habit-hooks`. It reports struct
 
 Start with `src/main/java/com/lexler/kata/routingrules/RoutingRules.java` and clean it up in small steps until `habit-hooks --all` reports no findings. `--all` scans every file, so the classes you extract are checked too.
 
-Work only on the branch you create in "Before starting", and on `main`. Don't read other branches or their history: they hold earlier runs of this kata, and the point is to find things yourself.
+Work only on the branch you create in "Before starting", and on `main`. Don't read other branches or their history.
 
 ## Before starting
 
