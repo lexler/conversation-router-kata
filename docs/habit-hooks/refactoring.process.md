@@ -9,7 +9,7 @@ Work only on the branch you create in "Before starting", and on `main`. Don't re
 ## Before starting
 
 1. Check `git status` that everything is checked in, otherwise stop.
-1. If on `main`, create and switch to a new branch from `main` (for example `git switch -c habit-hooks-run-1 main`), so `main` stays a clean baseline.
+1. If on `main`, create and switch to a new branch from `main`, so `main` stays a clean baseline: `git switch -c habit-hooks-run-1 main`. If that name is taken, use the next free number: `habit-hooks-run-2`, `habit-hooks-run-3`, and so on.
 
 ## Set up Habit Hooks
 
