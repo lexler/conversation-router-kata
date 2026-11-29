@@ -38,6 +38,18 @@ Fixes are refactorings: they must not change behavior. The acceptance test and i
 If you find a potential product bug, don't fix it since we're in the refactoring mode, so there should be no behavioral changes until we are done with refactoring.
 Log it in `docs/habit-hooks/sweep-findings.md`, under "Possible bugs", and commit with `bash tools/create-commit-message.sh completely_safe documentation "<short-message>"`.
 
+If `docs/habit-hooks/sweep-findings.md` doesn't exist yet, create it with these two sections:
+
+```markdown
+# Habit Hooks sweep findings
+
+## Possible bugs
+
+## Findings left unresolved
+```
+
+A possible bug names the file and method, what looks wrong, and how to confirm it. A finding left unresolved names the file, line and smell, and the reason you left it.
+
 ## Smells are prompts to investigate
 
 Findings point at places worth looking at. They are not thresholds to get under. The goal is well-designed code that speaks the domain language in `docs/terms.md`: small clear methods, no duplication, cohesive classes.
